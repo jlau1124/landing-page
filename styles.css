@@ -128,3 +128,64 @@ button{
 /* end of hero section */
 
 
+/* start of info section*/
+
+.random-info-section{
+    outline: 2px solid green;
+    height: 600px;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+}
+
+.random-info-section > * {
+    /* outline: 2px solid pink; */
+}
+
+.random-info-header{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin-top: 60px;
+}
+
+.box-container{
+    /* outline: 2px solid black; */
+    display: flex;
+    gap: 50px;
+}
+
+.card{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.box{
+    background-color: transparent;
+    border: 3px solid rgb(44, 132, 247);
+    width: 180px;
+    height: 180px;
+    border-radius: 12px;
+}
+
+
+.text{
+    /* outline: 2px solid purple; */
+    max-width: 180px;
+    height: 80px;
+    text-align: center;
+    margin-top: 10px;
+    color: rgb(77, 77, 77);
+}
+/* end of info section*/
+
+/* start of quote section */
+.quote-section{
+    background-color: #E5E7EB;
+    height: 400px;
+}
+
+
+/* end of quote section */
