@@ -131,7 +131,7 @@ button{
 /* start of info section*/
 
 .random-info-section{
-    outline: 2px solid green;
+    /* outline: 2px solid green; */
     height: 600px;
     display: flex;
     justify-content: flex-start;
@@ -139,9 +139,9 @@ button{
     align-items: center;
 }
 
-.random-info-section > * {
+/* .random-info-section > * { */
     /* outline: 2px solid pink; */
-}
+/* } */
 
 .random-info-header{
     font-size: 36px;
