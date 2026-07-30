@@ -276,3 +276,15 @@ img{
     margin-top: 12px;
 }
 /* end of call to action section */
+
+/* start of footer section */
+
+footer{
+    background: #1F2937;
+    height: 100px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* end of footer section */
