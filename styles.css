@@ -132,7 +132,7 @@ button{
 
 .random-info-section{
     /* outline: 2px solid green; */
-    height: 600px;
+    height: 550px;
     display: flex;
     justify-content: flex-start;
     flex-direction: column;
@@ -184,8 +184,35 @@ button{
 /* start of quote section */
 .quote-section{
     background-color: #E5E7EB;
-    height: 400px;
+    height: 550px;
+    font-size: 36px;
+    color: #1F2937;
+    font-style: italic;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
+
+.quote-info{
+    /* outline: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+}
+
+
+.quote{
+    max-width: 700px;
+    margin-bottom: 0;
+}
+
+.thor{
+    font-weight: 800;
+    font-size: 24px;
+    align-self: flex-end;
+    margin-top: 0;
+}
 
 /* end of quote section */
